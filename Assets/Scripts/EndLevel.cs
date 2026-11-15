@@ -1,5 +1,6 @@
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EndLevel : MonoBehaviour
 {
@@ -17,9 +18,7 @@ public class EndLevel : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        EditorApplication.ExitPlaymode();
-
-
+        SceneManager.LoadScene("WinScreen");
 
     }
-    }
+}
